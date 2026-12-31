@@ -1,0 +1,105 @@
+{
+ "date": "20270101",
+ "stocks": {
+  "005930": {
+   "name": "삼성전자",
+   "support": null,
+   "target": null
+  },
+  "000660": {
+   "name": "SK하이닉스",
+   "support": null,
+   "target": null
+  },
+  "402340": {
+   "name": "SK스퀘어",
+   "support": null,
+   "target": null
+  },
+  "373220": {
+   "name": "LG에너지솔루션",
+   "support": null,
+   "target": null
+  },
+  "207940": {
+   "name": "삼성바이오로직스",
+   "support": null,
+   "target": null
+  },
+  "005380": {
+   "name": "현대차",
+   "support": null,
+   "target": null
+  },
+  "009150": {
+   "name": "삼성전기",
+   "support": null,
+   "target": null
+  },
+  "068270": {
+   "name": "셀트리온",
+   "support": null,
+   "target": null
+  },
+  "032830": {
+   "name": "삼성생명",
+   "support": null,
+   "target": null
+  },
+  "105560": {
+   "name": "KB금융",
+   "support": null,
+   "target": null
+  },
+  "028260": {
+   "name": "삼성물산",
+   "support": null,
+   "target": null
+  },
+  "000270": {
+   "name": "기아",
+   "support": null,
+   "target": null
+  },
+  "012330": {
+   "name": "현대모비스",
+   "support": null,
+   "target": null
+  },
+  "055550": {
+   "name": "신한지주",
+   "support": null,
+   "target": null
+  },
+  "012450": {
+   "name": "한화에어로스페이스",
+   "support": null,
+   "target": null
+  },
+  "034730": {
+   "name": "SK",
+   "support": null,
+   "target": null
+  },
+  "006400": {
+   "name": "삼성SDI",
+   "support": null,
+   "target": null
+  },
+  "034020": {
+   "name": "두산에너빌리티",
+   "support": null,
+   "target": null
+  },
+  "086790": {
+   "name": "하나금융지주",
+   "support": null,
+   "target": null
+  },
+  "329180": {
+   "name": "HD현대중공업",
+   "support": null,
+   "target": null
+  }
+ }
+}
